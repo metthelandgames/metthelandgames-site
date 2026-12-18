@@ -162,6 +162,7 @@ a.btn:hover, a.btn:focus-visible { transform: translateY(-2px); filter: brightne
 .section h2 { font-size: 1.6rem; margin: 0 0 1rem; }
 
 .trailer { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: #000; }
+.watch { margin: 10px 0 0; text-align: right; font-size: 0.95rem; }  /* a plain link: no embed, no cookies */
 
 .shots {
   display: flex;
