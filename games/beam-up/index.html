@@ -44,8 +44,11 @@
 
     <section class="section">
       <h2>Trailer</h2>
-      <video class="trailer" controls playsinline preload="none" poster="/games/beam-up/poster.jpg" src="/games/beam-up/trailer.mp4"></video>
-      <p class="watch"><a href="https://youtu.be/y84aWNPQHeI">Watch on YouTube</a></p>
+      <a class="trailer yt" href="https://youtu.be/y84aWNPQHeI" data-yt="y84aWNPQHeI" aria-label="Play the Beam Up: World Tour trailer (YouTube)">
+        <img src="/games/beam-up/poster.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="yt-play" aria-hidden="true"></span>
+      </a>
+      <p class="watch">The trailer plays from YouTube when you press play.</p>
     </section>
 
     <section class="section">
@@ -95,5 +98,6 @@
     <p>&copy; 2026 met the land games &middot; <a href="/privacy.html">Privacy Policy</a> &middot; <a href="/support.html">Support</a></p>
     <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. App Store and the Apple logo are trademarks of Apple Inc.</p>
   </footer>
+  <script src="/yt.js" defer></script>
 </body>
 </html>
